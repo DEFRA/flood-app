@@ -38,7 +38,7 @@
     "@babel/cli": "7.28.6",
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.5",
-    "@defra/flood-webchat": "1.0.32",
+    "@defra/flood-webchat": "1.0.29",
     "@hapi/boom": "10.0.1",
     "@hapi/catbox-redis": "7.1.0",
     "@hapi/h2o2": "10.0.4",
