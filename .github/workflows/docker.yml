@@ -83,6 +83,8 @@ jobs:
           push: true
           labels: ${{ steps.meta.outputs.labels }}
           tags: ${{ steps.meta.outputs.tags }}
+          provenance: false
+          sbom: false
 
       # Generate a summary that will be displayed against the Job when selected in the Actions tab.
       # We this to quickly see details for the image generated instead of digging into the build output.
